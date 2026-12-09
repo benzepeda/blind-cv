@@ -1,6 +1,7 @@
 # blind-cv
 
 [![CI](https://github.com/benzepeda/blind-cv/actions/workflows/ci.yml/badge.svg)](https://github.com/benzepeda/blind-cv/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/blind-cv.svg)](https://www.npmjs.com/package/blind-cv)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Anonymize CVs and resumes for blind hiring.** blind-cv removes the personal data that can bias a hiring decision (name, photo, age, gender, marital status, nationality, religion, contact details, ID numbers) and leaves what matters for the evaluation untouched: experience, education, skills, languages and achievements.
@@ -23,10 +24,10 @@ Studies of hiring repeatedly find that identical CVs get different responses dep
 ## Install
 
 ```sh
-npm install github:benzepeda/blind-cv
+npm install blind-cv
 ```
 
-blind-cv is installed straight from this GitHub repository (it is not published on the npm registry). npm builds it during the install. With Bun: `bun add github:benzepeda/blind-cv`.
+With Bun: `bun add blind-cv`.
 
 ## Usage
 
@@ -129,7 +130,7 @@ Clears `basics.name`, `image`, `email`, `phone`, `url`, `location` and `profiles
 
 ## CLI
 
-After installing blind-cv from GitHub (see [Install](#install)), the `blind-cv` command is available through `npx` in that project. Install it with `npm install -g github:benzepeda/blind-cv` to use `blind-cv` anywhere.
+After installing blind-cv (see [Install](#install)), the `blind-cv` command is available through `npx` in that project. Install it with `npm install -g blind-cv` to use `blind-cv` anywhere.
 
 ```sh
 npx blind-cv cv.txt > cv-blind.txt      # anonymized text

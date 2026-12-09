@@ -1,6 +1,7 @@
 # blind-cv
 
 [![CI](https://github.com/benzepeda/blind-cv/actions/workflows/ci.yml/badge.svg)](https://github.com/benzepeda/blind-cv/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/blind-cv.svg)](https://www.npmjs.com/package/blind-cv)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 
 **Anonimiza CVs para selección a ciegas.** blind-cv quita los datos personales que pueden sesgar una contratación (nombre, foto, edad, sexo, estado civil, nacionalidad, religión, contacto, documentos de identidad) y deja intacto lo que importa para evaluar: experiencia, formación, habilidades, idiomas y logros.
@@ -14,10 +15,8 @@ Los estudios sobre contratación encuentran una y otra vez que CVs idénticos re
 ## Instalación y uso
 
 ```sh
-npm install github:benzepeda/blind-cv
+npm install blind-cv
 ```
-
-Se instala directo desde este repositorio de GitHub (no está publicado en npm); npm lo compila durante la instalación.
 
 ```js
 import { anonymize, detect } from 'blind-cv';
@@ -31,7 +30,7 @@ const encontrados = detect(textoDelCv); // solo detecta, no cambia nada
 
 Opciones principales: `languages` (`en`, `es`, `pt`, `fr`), `countries` (documentos a buscar), `types` (qué quitar), `mode` (`redact` → `[NOMBRE]`, `mask` → `████`, `remove`), `labelLanguage`, `keep` (términos que nunca se tocan) y `names` (nombres que ya conocés). También hay `anonymizeHtml` (quita la foto y los enlaces a redes) y `anonymizeJsonResume` (formato JSON Resume).
 
-Línea de comandos (funciona con `npx` después de instalarlo desde GitHub como arriba; con `npm install -g github:benzepeda/blind-cv` queda disponible en cualquier carpeta):
+Línea de comandos (funciona con `npx` después de instalarlo como arriba; con `npm install -g blind-cv` queda disponible en cualquier carpeta):
 
 ```sh
 npx blind-cv cv.txt > cv-ciego.txt

@@ -3,19 +3,18 @@
   "version": "0.1.0",
   "description": "Anonymize CVs and resumes for blind hiring: strip names, photos, age, gender, contact details, ID numbers and other bias-prone data while keeping experience, education and skills.",
   "keywords": [
-    "cv",
-    "resume",
-    "anonymize",
+    "anonymization",
     "blind-hiring",
-    "bias",
+    "cv",
+    "diversity",
+    "hr-tech",
     "pii",
+    "privacy",
     "recruiting",
-    "hr",
-    "ats",
-    "redact",
-    "privacy"
+    "resume",
+    "typescript"
   ],
-  "homepage": "https://github.com/benzepeda/blind-cv#readme",
+  "homepage": "https://benzepeda.github.io/blind-cv/",
   "bugs": {
     "url": "https://github.com/benzepeda/blind-cv/issues"
   },
@@ -47,7 +46,9 @@
     "blind-cv": "./dist/cli.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=18.18"
@@ -74,5 +75,9 @@
     "typescript-eslint": "^8.75.0",
     "vite": "^6.4.6",
     "vitest": "^3.2.7"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
   }
 }

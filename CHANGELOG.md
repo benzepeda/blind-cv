@@ -3,9 +3,9 @@
 All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## Unreleased
 
-## [0.1.0] - 2026-12-08
+## 0.1.0 - 2026-12-08
 
 ### Added
 
@@ -17,6 +17,3 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Options: `languages`, `countries`, `types`, `mode` (`redact`, `mask`, `remove`), `labelLanguage`, `mask`, `keep` and `names`.
 - `blind-cv` command-line tool.
 - Browser demo in `docs/`.
-
-[Unreleased]: https://github.com/benzepeda/blind-cv/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/benzepeda/blind-cv/releases/tag/v0.1.0

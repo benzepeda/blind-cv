@@ -1,6 +1,5 @@
 # blind-cv
 
-[![npm version](https://img.shields.io/npm/v/blind-cv.svg)](https://www.npmjs.com/package/blind-cv)
 [![CI](https://github.com/benzepeda/blind-cv/actions/workflows/ci.yml/badge.svg)](https://github.com/benzepeda/blind-cv/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -24,8 +23,10 @@ Studies of hiring repeatedly find that identical CVs get different responses dep
 ## Install
 
 ```sh
-npm install blind-cv
+npm install github:benzepeda/blind-cv
 ```
+
+blind-cv is installed straight from this GitHub repository (it is not published on the npm registry). npm builds it during the install. With Bun: `bun add github:benzepeda/blind-cv`.
 
 ## Usage
 
@@ -39,7 +40,7 @@ console.log(text); // the CV with personal data replaced
 const found = detect(cvText); // [{ type: 'email', value: '...', start: 120, end: 140, replacement: '[EMAIL]' }, ...]
 ```
 
-CommonJS: `const { anonymize } = require('blind-cv')`. Deno: `import { anonymize } from 'npm:blind-cv'`.
+CommonJS: `const { anonymize } = require('blind-cv')`. Deno: install it with npm as above in a project with a `package.json`, then `import { anonymize } from 'blind-cv'`.
 
 ### Before and after
 
@@ -127,6 +128,8 @@ const { resume, findings } = anonymizeJsonResume(json);
 Clears `basics.name`, `image`, `email`, `phone`, `url`, `location` and `profiles`, and the names in `references`; anonymizes summaries, highlights and other free text; keeps companies, positions, dates, education and skills. The input object is not modified. Each finding has a `path` such as `basics.email` or `work[0].summary`.
 
 ## CLI
+
+After installing blind-cv from GitHub (see [Install](#install)), the `blind-cv` command is available through `npx` in that project. Install it with `npm install -g github:benzepeda/blind-cv` to use `blind-cv` anywhere.
 
 ```sh
 npx blind-cv cv.txt > cv-blind.txt      # anonymized text

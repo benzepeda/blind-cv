@@ -11,7 +11,7 @@ Thanks for helping make hiring a little fairer. Bug reports, new countries, new 
 ## Development
 
 ```sh
-npm install
+npm install       # also builds dist/ (prepare script)
 npm test          # vitest with coverage (thresholds: 90 % lines)
 npm run lint      # eslint + prettier + tsc
 npm run build     # dist/ and the demo bundle in docs/vendor/
@@ -80,5 +80,5 @@ Only add `standalone` when an unlabelled number in that format is very unlikely 
 
 - One topic per pull request, with tests.
 - `npm run lint`, `npm test` and `npm run build` must pass (CI runs them on Node 18, 20 and 22).
-- Add a line under `## [Unreleased]` in `CHANGELOG.md`.
+- Add a line under `## Unreleased` in `CHANGELOG.md`.
 - Commit messages in English or Spanish, short and descriptive.

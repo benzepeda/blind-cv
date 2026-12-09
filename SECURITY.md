@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security fixes are released for the latest minor version of blind-cv.
+Security fixes go to the `main` branch of this repository.
 
 ## Reporting a vulnerability
 
@@ -14,12 +14,12 @@ Please include:
 - steps or a minimal input to reproduce it (use invented data only — never a real CV);
 - the version of blind-cv and the runtime (Node, Deno, Bun or browser).
 
-You will get an answer within 7 days. Once the issue is confirmed and fixed, a new version is published and the reporter is credited in the changelog unless they prefer otherwise.
+You will get an answer within 7 days. Once the issue is confirmed and fixed, the fix is pushed to `main` and the reporter is credited in the changelog unless they prefer otherwise.
 
 ## What counts
 
 - Personal data that blind-cv **should** remove according to the README but leaves in the output in a systematic way (a whole category or format).
 - Inputs that make blind-cv hang or use excessive memory or CPU (for example, a regular-expression denial of service).
-- Problems in the CLI or the published package.
+- Problems in the CLI or in the package as installed from GitHub.
 
 A single missed name or value in an unusual CV is a normal limitation; please open a regular issue with an invented example instead.

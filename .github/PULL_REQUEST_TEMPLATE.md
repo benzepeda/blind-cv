@@ -7,5 +7,5 @@
 - [ ] Tests added or updated (including things that must **not** be removed)
 - [ ] `npm run lint`, `npm test` and `npm run build` pass
 - [ ] Only invented data in code, tests and examples
-- [ ] `CHANGELOG.md` updated under `[Unreleased]`
+- [ ] `CHANGELOG.md` updated under `Unreleased`
 - [ ] README updated if the behaviour or the supported countries/languages changed

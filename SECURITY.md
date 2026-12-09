@@ -6,9 +6,9 @@ Security fixes are released for the latest minor version of blind-cv.
 
 ## Reporting a vulnerability
 
-Please **do not open a public issue** for security problems.
+Please report vulnerabilities privately through GitHub: go to the Security tab of this repository and click 'Report a vulnerability'. Do not open a public issue for security problems.
 
-Report them by email to **<CORREO_BENZEPEDA>** with:
+Please include:
 
 - a description of the problem and its impact;
 - steps or a minimal input to reproduce it (use invented data only — never a real CV);

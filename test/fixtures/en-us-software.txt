@@ -1,0 +1,26 @@
+Daniel J. Whitmore
+Senior Software Engineer
+221 Maple Street, Apt 4B
+Springfield, IL 62704
+(555) 010-4477 | daniel.whitmore@example.com | linkedin.com/in/daniel-whitmore-dev | https://github.com/dwhitmore
+Age: 34 · Married with two children · SSN: 123-45-6789
+
+SUMMARY
+Backend engineer with 10+ years of experience building payment systems in Python 3.11 and Go 1.22.
+Whitmore led a team of 8 engineers and cut infrastructure costs by $1,200,000 per year.
+
+EXPERIENCE
+Northwind Payments — Chicago, IL (2019 – 2024)
+Staff Engineer
+- Migrated 4,500,000 accounts to PostgreSQL 15.4 with zero downtime.
+- Reduced p99 latency from 850 ms to 120 ms.
+
+Globex Corporation — Austin, TX (2014 – 2019)
+Software Engineer
+- Built the reconciliation service used by 3,000 merchants.
+
+EDUCATION
+B.Sc. Computer Science, State University — 2010 – 2014
+
+SKILLS
+Python, Go, Kubernetes, GitHub Actions, Terraform, AWS

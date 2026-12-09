@@ -1,0 +1,18 @@
+Inês Carvalho Ferreira
+Enfermeira
+
+Morada: Rua Augusta 100, 2.º Esq.
+1100-053 Lisboa
+Telemóvel: +351 912 345 678
+Email: ines.ferreira@example.pt
+Cartão de Cidadão: 12345678 9 ZZ1
+Data de nascimento: 30 de setembro de 1989
+Nacionalidade: Portuguesa
+
+EXPERIÊNCIA
+Hospital Tejo Azul — Lisboa (2014 – 2024)
+Enfermeira especialista
+- Coordenou uma equipa de 18 enfermeiros.
+
+FORMAÇÃO
+Licenciatura em Enfermagem, 2007 – 2011

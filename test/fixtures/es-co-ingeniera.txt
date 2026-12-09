@@ -1,0 +1,20 @@
+Laura Camila Restrepo Gómez
+Ingeniera de Datos
+Cra. 7 # 72-41, Apto 502, Bogotá
+Cel. 300 123 4567 · laura.restrepo@example.co
+C.C. 79.123.456 de Bogotá
+Edad: 27 años
+
+PERFIL
+Ingeniera de datos con 5 años de experiencia en pipelines de Spark 3.5 y Airflow 2.8.
+
+EXPERIENCIA
+Banco Andino — Bogotá D.C. (2021 – 2024)
+Ingeniera de Datos
+- Procesó 2 TB diarios con una disponibilidad del 99,9 %.
+
+Logística del Caribe — Barranquilla (2019 – 2021)
+Analista de datos
+
+EDUCACIÓN
+Ingeniería de Sistemas, 2014 – 2019

@@ -1,0 +1,16 @@
+DATOS PERSONALES
+Nombre	Rosa Elena Quispe Huamán
+Documento	DNI 45678912
+Fecha de nacimiento
+08/11/1992
+Dirección	Jr. Las Begonias 456, Lince, Lima
+Teléfono	+51 987 654 321
+Correo	rosa.quispe@example.pe
+
+EXPERIENCIA LABORAL
+Clínica Los Andes Norte — Lima (2017 – 2024)
+Enfermera jefe de turno
+- Coordinó a 14 técnicos de enfermería.
+
+FORMACIÓN
+Licenciatura en Enfermería, 2010 – 2015

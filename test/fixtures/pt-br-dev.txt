@@ -1,0 +1,22 @@
+João Pedro Almeida Santos
+Desenvolvedor Back-end Sênior
+Rua das Flores, 123, apto 45 – Jardim Paulista, São Paulo – SP, CEP 01410-000
+Telefone: (11) 98765-4321 | E-mail: joao.almeida@example.com.br
+github.com/jpalmeida
+Data de nascimento: 15/07/1990 · Estado civil: casado · dois filhos
+CPF: 123.456.789-09 · RG: 12.345.678-9
+
+RESUMO PROFISSIONAL
+Desenvolvedor com 9 anos de experiência em Java 21 e Kotlin. Almeida liderou a migração para a nuvem.
+
+EXPERIÊNCIA PROFISSIONAL
+Banco Horizonte S.A. — São Paulo (2019 – 2024)
+Desenvolvedor Sênior
+- Reduziu o tempo de resposta da API em 60 %.
+- Processou R$ 2.500.000 em transações por dia.
+
+Agência Ipê — Campinas (2015 – 2019)
+Desenvolvedor Pleno
+
+FORMAÇÃO ACADÊMICA
+Ciência da Computação, 2010 – 2014

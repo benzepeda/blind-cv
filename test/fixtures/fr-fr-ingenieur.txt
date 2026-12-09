@@ -1,0 +1,26 @@
+Thomas Lefèvre
+Ingénieur DevOps
+
+12 rue des Lilas
+75011 Paris
+Tél. : 06 39 98 12 34 · thomas.lefevre@example.fr
+Né le 3 avril 1990 · Situation familiale : marié, 2 enfants
+Nationalité : française
+N° de sécurité sociale : 2 94 03 75 120 005 91
+
+PROFIL
+Ingénieur DevOps avec 8 ans d'expérience sur Kubernetes 1.29 et Terraform.
+
+EXPÉRIENCE PROFESSIONNELLE
+Société Lyonnaise des Logiciels — Lyon (2018 – 2024)
+Ingénieur DevOps senior
+- Réduction des coûts cloud de 35 % (450 000 € par an).
+
+Atelier Numérique — Nantes (2014 – 2018)
+Administrateur systèmes
+
+FORMATION
+Diplôme d'ingénieur, 2009 – 2014
+
+LANGUES
+Français (natif), Anglais (courant), Espagnol (intermédiaire)

@@ -1,0 +1,39 @@
+{
+  "basics": {
+    "name": "Lucas Moreau",
+    "label": "Full-stack Developer",
+    "image": "https://example.com/photos/lucas.jpg",
+    "email": "lucas.moreau@example.com",
+    "phone": "+33 6 39 98 45 67",
+    "url": "https://lucasmoreau.dev",
+    "summary": "Developer with 7 years of experience. Lucas loves TypeScript 5.4 and Rust.",
+    "location": {
+      "address": "8 rue Victor Hugo",
+      "postalCode": "69002",
+      "city": "Lyon",
+      "countryCode": "FR",
+      "region": "Auvergne-Rhône-Alpes"
+    },
+    "profiles": [
+      { "network": "GitHub", "username": "lmoreau", "url": "https://github.com/lmoreau" },
+      { "network": "LinkedIn", "username": "lucas-moreau", "url": "https://linkedin.com/in/lucas-moreau" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Initech France",
+      "position": "Senior Developer",
+      "url": "https://initech.example",
+      "startDate": "2019-04-01",
+      "endDate": "2024-06-30",
+      "summary": "Built the billing platform. Contact Lucas Moreau at lucas.moreau@example.com for details.",
+      "highlights": ["Cut build times by 70 %", "Mentored 5 juniors"]
+    }
+  ],
+  "education": [
+    { "institution": "École Centrale du Rhône", "area": "Computer Science", "studyType": "Master", "startDate": "2012", "endDate": "2017" }
+  ],
+  "skills": [{ "name": "Web", "keywords": ["TypeScript", "Node.js", "PostgreSQL"] }],
+  "languages": [{ "language": "French", "fluency": "Native" }, { "language": "English", "fluency": "Fluent" }],
+  "references": [{ "name": "Claire Dubois", "reference": "Lucas is a great engineer." }]
+}

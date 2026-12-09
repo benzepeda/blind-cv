@@ -1,0 +1,26 @@
+CURRICULUM VITAE
+Ana Sofía Ramírez Torres
+Desarrolladora Full Stack
+Calle Los Olivos 123, Col. Del Valle, C.P. 03100, Ciudad de México
+Tel: +52 55 1234 5678 | ana.ramirez@example.com | linkedin.com/in/ana-ramirez-dev
+Fecha de nacimiento: 12/03/1994 · Edad: 30 años · Estado civil: Casada · 2 hijos
+Nacionalidad: Mexicana
+CURP: LOAA900312MDFPNN02 · RFC: LOAA900312ABA
+
+PERFIL
+Desarrolladora con 8 años de experiencia en Node.js 18 y React 18.2. Ramírez lideró la migración a microservicios.
+
+EXPERIENCIA LABORAL
+Acme Software S.A. de C.V. — Guadalajara, Jalisco (2019 – 2023)
+Líder técnica
+- Redujo costos de infraestructura en $1,200,000 MXN al año.
+- Atendió a 150,000 usuarios activos.
+
+Servicios Norte S.C. — Monterrey, Nuevo León (2015 – 2019)
+Desarrolladora backend
+
+EDUCACIÓN
+Ingeniería en Sistemas Computacionales, Universidad Central — 2010 – 2015
+
+IDIOMAS
+Español (nativo), Inglés (C1)

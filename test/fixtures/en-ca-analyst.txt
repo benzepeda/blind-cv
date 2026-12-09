@@ -1,0 +1,21 @@
+Priya Ramanathan
+Data Analyst | Toronto, ON | @priya_codes
+Phone: +1 416 555 0142 · priya.r@example.ca
+Gender: Female · Pronouns: she/her
+SIN: 123-456-782
+
+PROFESSIONAL SUMMARY
+Analyst with 6 years of experience turning messy data into decisions. Fluent in English and French.
+
+WORK EXPERIENCE
+Maple Leaf Analytics, Toronto — Senior Data Analyst, 03/2020 – 05/2024
+- Built 40+ dashboards in Power BI and Tableau for 12 business units.
+- Automated monthly reporting, saving 300 hours per year.
+
+Contoso Retail, Montreal — Junior Analyst, 2018 – 2020
+
+EDUCATION
+M.Sc. Statistics, 2016 – 2018
+
+SKILLS
+SQL, Python (pandas 2.2), R, dbt, Snowflake

@@ -1,0 +1,26 @@
+name: New country or language
+description: Ask for (or offer to add) identity documents of a country, or a new language
+labels: [enhancement]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: Country or language
+      placeholder: Paraguay (PY) / Italian (it)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: |
+        For a country: the documents, their format, how the check digit works and a link to an official source.
+        For a language: common CV labels (name, phone, date of birth...). Invented examples only.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to send a pull request (see CONTRIBUTING.md)

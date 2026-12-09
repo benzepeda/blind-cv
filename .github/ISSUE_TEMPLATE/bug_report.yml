@@ -1,0 +1,42 @@
+name: Bug report
+description: Personal data was missed, or something that should stay was removed
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste a real CV or real personal data.** Write an invented example that reproduces the problem
+        (use `example.com` emails, made-up names and numbers).
+  - type: textarea
+    id: input
+    attributes:
+      label: Invented input
+      description: The smallest text that shows the problem.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The output, or the `--json` findings.
+    validations:
+      required: true
+  - type: input
+    id: options
+    attributes:
+      label: Options used
+      placeholder: "{ mode: 'redact', languages: ['es'] }"
+  - type: input
+    id: version
+    attributes:
+      label: blind-cv version and runtime
+      placeholder: 0.1.0, Node 20
+    validations:
+      required: true
